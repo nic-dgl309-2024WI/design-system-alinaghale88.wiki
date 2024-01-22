@@ -54,7 +54,7 @@ John is a first year research student, who needs a way to familiarize himself wi
 1. Image Section
 2. Content Section
 
-## Product list page
+### Product list page
 1. Disclaimer Section with CTA
 2. Product List Section
 

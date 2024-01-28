@@ -18,15 +18,15 @@ John is a first year research student, pursuing a degree in Environmental Scienc
 ## Need statements
 Teena, an environmental activist, needs a way to purchase a variety of plants so that she can use it for her upcoming afforestation campaign.
 
-Kylie is an interior designer, who needs a way to checkout a range of indoor plants so that she can incorporate them perfectly with the space she is designing.
+Kylie is an interior designer, who needs a way to checkout a range of plants so that she can incorporate them perfectly with the space she is designing.
 
 John is a first year research student, who needs a way to familiarize himself with different species of plants available in the Comox Valley so that he can prepare his research paper.
 
 ## Call to actions 
 * Establish online presence: Join Our Facebook Community
 * Provide information about the business to the visitors: Know More About Us, Read What Our Customers Say
-* Promote sales and awareness for the products sold: Discover Our Botanical Treasures, View Full Details
-* Generate leads via visitor engagement: Checkout Our Gift Certificate, Contact Us For Personalized Support
+* Promote sales and awareness for the products sold: Discover Our Botanical Treasures, Shop Garden Supplies, View Full Details
+* Generate leads via visitor engagement: (Get Yours Now: Gift Certificates Available In Just 3 Easy Steps!), Contact Us For Personalized Support
 
 ## Content outline
 ### Universal content 
@@ -35,88 +35,49 @@ John is a first year research student, who needs a way to familiarize himself wi
 * Navigation menu
 * Social icon
 2. Footer
-* Company Information
-* Contact Information
-* Navigation menu
+* Description and Social media icons
+* Quick Links
+* Instagram Feed Widget
 * Copyright information
 
 ### Home page
-1. Hero Section
-2. Promotional Section
-3. Product Section
-4. Instruction Section
-5. CTA Section
-6. Promotional Section 2
-7. Information Resources Section
-8. Services Section
+1. Notice Section
+2. Hero Section with a CTA
+3. Promotional Section
+4. Connect With Us Section
+5. Visit Us Section
+6. General Enquiries Section
 
-### About us page
-1. Image Section
-2. Content Section
+### About page
+1. Overview Section
+2. Services Section
+3. Testimonial Section
 
-### Product list page
-1. Disclaimer Section with CTA
-2. Product List Section
+### Products page
+1. Disclaimer Section
+2. Products Category Section
+
+### Product Category page
+1. Disclaimer Section
+2. Product Filter Section
+3. Product Listings Section
 
 ### Product page
 1. Product Info Section
+2. Related Products Section
 
-### FAQ page
-1. Instruction Section
-2. FAQ Section
-3. Policy Section
-
-### Testimonials page
-1. Testimonial Section
+### Resources page
 
 ### Blog page
-1. Information Section
-2. Blog Section
+1. Author Information Section
+2. Blog List Section
+
+### FAQ page
+1. FAQ Section
+
+### GIFT Certificate page
+1. Gift Certificate Information Section
 
 ### Contact page
 1. Contact Form Section
 2. Contact Details Section
-
-### Top 10 Weeping Japanese Maples page
-1. Image Section
-2. Content Section
-
-### Top 10 Dwarf Conifers page
-1. Image Section
-2. Content Section
-
-### Top 10 Flowering deciduous trees page
-1. Image Section
-2. Content Section
-
-### Top 10 Ornamental Grasses page
-1. Image Section
-2. Content Section
-
-### Top 10 Deciduous Flowering Shrubs page
-1. Image Section
-2. Content Section
-
-### Top 10 Japanese Maples with green foliage page
-1. Image Section
-2. Content Section
-
-### Top 10 Plants for Hedging page
-1. Image Section
-2. Content Section
-
-### Top 10 Large specimen trees page
-1. Image Section
-2. Content Section
-
-### Top 10 Shrubs for container growing page
-1. Image Section
-2. Content Section
-
-### Top 10 Plants with purple foliage page
-1. Image Section
-2. Content Section
-
-### Top 10 Japanese Maples with purple foliage page
-1. Image Section
-2. Content Section

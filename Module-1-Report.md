@@ -6,3 +6,5 @@
 ## Feedback
 ## Revisions
 ## Reflection
+My major takeaway from this module would be that, appropriate content classification helps you add context to even a roughly scattered content, and adhering to industry-standard practices accelerates the process for arranging these contents in a coherent manner. The instructions provided so far has been very detailed and it has really helped me navigate well through the project. In terms of the site content, I am now clear about how I want to set the layout for the new website which will eventually help me work towards my next goal i.e. working on the aesthetic of the Outback Nursery Site Redesign.
+

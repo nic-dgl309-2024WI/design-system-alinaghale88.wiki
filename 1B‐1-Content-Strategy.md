@@ -2,6 +2,7 @@
 ## Business goals
 * Establish online presence
 * Provide information about the business to the visitors
+* Persuade customers to visit the Nursery
 * Promote sales and awareness for the products sold
 * Generate leads via visitor engagement
 
@@ -24,8 +25,8 @@ John is a first year research student, who needs a way to familiarize himself wi
 
 ## Call to actions 
 * Establish online presence: Join Our Facebook Community
-* Provide information about the business to the visitors: Know More About Us, Read What Our Customers Say
-* Promote sales and awareness for the products sold: Discover Our Botanical Treasures, Shop Garden Supplies, View Full Details
+* Provide information about the business to the visitors: How We Started, Read What Our Customers Say
+* Promote sales and awareness for the products sold: Discover Our Botanical Treasures, Shop Garden Supplies, Get Full Detail
 * Generate leads via visitor engagement: (Get Yours Now: Gift Certificates Available In Just 3 Easy Steps!), Contact Us For Personalized Support
 
 ## Content outline
@@ -42,15 +43,13 @@ John is a first year research student, who needs a way to familiarize himself wi
 ### Home page
 1. Notice Section
 2. Hero Section with a CTA
-3. Promotional Section
-4. Connect With Us Section
-5. Visit Us Section
-6. General Enquiries Section
-
-### About page
-1. Overview Section
-2. Services Section
-3. Testimonial Section
+3. About Us Section
+4. Promotional Section
+5. Connect With Us Section
+6. Resources Section with a CTA
+7. Blog Section
+8. Visit Us Section
+9. General Enquiries Section
 
 ### Products page
 1. Disclaimer Section
@@ -76,6 +75,11 @@ John is a first year research student, who needs a way to familiarize himself wi
 
 ### GIFT Certificate page
 1. Gift Certificate Information Section
+
+### About page
+1. Overview Section
+2. Services Section
+3. Testimonial Section
 
 ### Contact page
 1. Contact Form Section

@@ -4,7 +4,7 @@
 2. Coded the Color section of my design system, highlighting the swatches for every color of the website color scheme
 3. Coded a Typography page, highlighting all the Typefaces and fonts to be used for the Outback Nursery website redesign
 ## Feedback
-I received a positive response from my instructor for the layout of my Design System page and for both the color scheme and typeface I had chosen for the Outback Nursery website redesign. However, there was a considerable number of accessibility issues when it came to portrayal of the information on all the added pages. For example, the color I had used for the active menu were not in good contrast with the white background of the pages, my Typography page did not mention the class details and use-case for all the fonts that I plan to use on my website, the text label on the color swatches inside the Colours page were not legible. 
+I received a positive response from my instructor for the layout of my Design System page and for both the color scheme and typeface I had chosen for the Outback Nursery website redesign. However, there was a considerable number of accessibility issues when it came to portrayal of the information on all the added pages. For example, the color I had used for the active menu were not in good contrast with the white background of the pages, my Typography page did not mention the class details and use-case for all the fonts that I planned to use on my website, the text label on the color swatches inside the Colours page were not legible. 
 
 Along with these, there were also some oversights in the code. I missed out on adding namespacing for some of the CSS classes and needed to define multiple class names for colors that would be applied both as a background and text color.
 

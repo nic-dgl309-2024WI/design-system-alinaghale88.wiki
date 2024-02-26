@@ -20,4 +20,6 @@ The following are the list of revisions I completed in order to optimize the con
 7. Applied namespacing to all existing CSS classes
 8. Added descriptive comments for every CSS ruleset
 ## Reflection
+Working on the tasks assigned for this module introduced me with ways to optimize CSS codes. I got a chance to practice implementing CSS variables, namespacing, BEM naming conventions, all of which contribute to code maintainability and scalability.
 
+For me, the most insightful was how curating a design system automates your strategic thinking. My participation in this module fueled my perception that creativity is not always spontaneous, but rather a sense formed from iterative process of multiple experiments and exploration.

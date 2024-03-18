@@ -24,7 +24,8 @@ In response to the feedback provided, the following are the revisions I made:
 4. Increased gap value between Tools and Skills columns in the Developer page
 5. Applied a max-width value of 760px to the Developer page container and made the image and content occupy full-width of the set container size
 6. Updated homepage wireframes with an added Services section
-7. Removed Instagram section from the footer column and replaced it with 
+7. Added social media icons on the site header
+8. Removed Instagram Feed Widget from the footer column
 
 ## Reflection
 My takeaways from this module was practicing blending different elements of a web page such as text, image, headings and tables with whitespace in order to provide context to the added content and setting up good aesthetic appeal for the website. I got to know about some effective techniques for setting up spacing such as the principle of proximity and the 4px system, and am eager to explore more.

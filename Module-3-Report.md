@@ -9,7 +9,7 @@ My instructor praised the arrangement, logic, ease of understanding and responsi
 
 A few things that needed to be revised were as follows:
 1. The category headings in the side navbar should not have hover states
-2. Apply CSS namespacing to the existing base layout classes
+2. CSS namespacing should be applied to the existing base layout classes
 3. Not to use pixel-based padding and follow 4px system
 4. Increase gap between Tools and Skills columns in the Developer page
 5. Set shorter max-width value for the Developer page container and make the image and content width occupy full-width of the set container size
@@ -22,11 +22,11 @@ In response to the feedback provided, the following are the revisions I made:
 2. Applied CSS namespacing to the existing base layout classes
 3. Updated the CSS class and property defined for pixel-based padding to rem-based padding
 4. Increased gap value between Tools and Skills columns in the Developer page
-5. Applied a max-width value of 760px to the Developer page container and made the image and content width occupy full-width of the set container size
+5. Applied a max-width value of 760px to the Developer page container and made the image and content occupy full-width of the set container size
 6. Updated homepage wireframes with an added Services section
 7. Removed Instagram section from the footer column and replaced it with 
 
 ## Reflection
-Best practices for adding space between contents in websites. How spacing develops perception of relation between contents.
+My takeaways from this module was practicing blending different elements of a web page such as text, image, headings and tables with whitespace in order to provide context to the added content and setting up good aesthetic appeal for the website. I got to know about some effective techniques for setting up spacing such as the principle of proximity and the 4px system, and am eager to explore more.
 
-How sitemap generation and proper analyzing of the content flow and knowing of which features to implement accelerates the website design process.
+The Wireframes assignment had been more of like joining the dots, paired up with a couple of layout design research. The content mapping, progress on the Design System so far and the element requirements set for the homepage, combined altogether, streamlined my visualization process.

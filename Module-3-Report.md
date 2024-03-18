@@ -13,9 +13,17 @@ A few things that needed to be revised were as follows:
 3. Not to use pixel-based padding and follow 4px system
 4. Increase gap between Tools and Skills columns in the Developer page
 5. Set shorter max-width value for the Developer page container and make the image and content width occupy full-width of the set container size
-6. Include Services section in the wireframe for homepage 
+6. Include Services section in the wireframes for homepage 
 7. Not to add Instagram section and any other features in the wireframe that cannot be made functional in the redesigned version of the Outback Nursery website
 
 ## Revisions
+In response to the feedback provided, the following are the revisions I made:
+1. Created and applied a new component class for the link's category
+2. Applied CSS namespacing to the existing base layout classes
+3. Updated the CSS class and property defined for pixel-based padding to rem-based padding
+4. Increased gap value between Tools and Skills columns in the Developer page
+5. Applied a max-width value of 760px to the Developer page container and made the image and content width occupy full-width of the set container size
+6. Updated homepage wireframes with an added Services section
+7. Removed Instagram section from the footer column and replaced it with 
 
 ## Reflection

@@ -27,3 +27,6 @@ In response to the feedback provided, the following are the revisions I made:
 7. Removed Instagram section from the footer column and replaced it with 
 
 ## Reflection
+Best practices for adding space between contents in websites. How spacing develops perception of relation between contents.
+
+How sitemap generation and proper analyzing of the content flow and knowing of which features to implement accelerates the website design process.

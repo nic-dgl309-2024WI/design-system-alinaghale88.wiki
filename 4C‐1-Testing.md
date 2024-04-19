@@ -32,4 +32,16 @@
 * No issues were detected in the added CSS styles.
 
 ## Performance testing
+### 1. Testing Result for mobile screen
+![Performance testing result for mobile screen](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/performance-result-mobile.png)
+
+### 2. Testing Result for desktop screen
+![Performance testing result for desktop screen](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/performance-result-desktop.png)
+
 ### Accessibility testing 
+**Before:**
+<br><br>
+![Accessibility Report before](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/accessibility-report-before.png)
+<br><br>
+**After:**
+<br><br>

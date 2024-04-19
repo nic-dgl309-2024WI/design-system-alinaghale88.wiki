@@ -17,5 +17,16 @@
 * I have tried making the site design as consistent as possible. Initially, the Contact section on the homepage had a dashed divider to create a sense of visual separation between the contact details and the contact form. However, this design element was not used with any of the other homepage sections which can give site user a feel of introducing a new design element on the website. To stick to the design consistency, I removed this design element from the Contact section.
 
 ## HTML and CSS code validation
+### 1. HTML Validation Results
+**Before:**
+![HTML Validation Result before correction](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/html-validation-result-before.png)
+**After:**
+![HTML Validation Result After correction](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/html-validation-result-after.png)
+* There was a space character present in the mailto: URL scheme before the email address (name@email.com), which was causing the error. I removed the spacing to fix the issue.
+
+### 2. CSS Validation Result
+![CSS Validation Result](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/css-validation-result.png)
+* No issues were detected in the added CSS styles.
+
 ## Performance testing
 ### Accessibility testing 

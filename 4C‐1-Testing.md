@@ -52,4 +52,4 @@ There were mainly two accessibility concerns for the Outback Nursery homepage.
 To fix this issue, I made the following changes:
 * Associated each input field with a label element.
 * Add aria-label attribute for the social links and decorative icons to provide meaningful labels for screen reader users.
-* Set aria-hidden="true" on the <i> element to indicate that the icon itself is decorative and should be ignored by assistive technologies.
+* Set aria-hidden="true" for the icon element to indicate that the icon itself is decorative and should be ignored by assistive technologies.

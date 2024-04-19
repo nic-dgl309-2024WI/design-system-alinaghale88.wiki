@@ -44,6 +44,7 @@ I have tried making the site design as consistent as possible. Initially, the Co
 ![Accessibility Report before](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/accessibility-report-before.png)
 <br><br>
 **After:**
+![Accessibility Report after](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/accessibility-report-after.png)
 <br><br>
 There were mainly two accessibility concerns for the Outback Nursery homepage. 
 * The contact form added was missing labels.

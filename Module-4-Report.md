@@ -32,6 +32,6 @@ In response to the feedback provided, the following are the revisions I made:
 9. Completed Design System by adding pages for all the components used in my Homepage of the Outback Nursery website redesign
 
 ## Reflection
-Reflecting back on the tasks completed for this assignment, I would say that I learned a lot while practicing applying the design concepts we learned in classroom to a real world project. Website design is an iterative process, no matter how much you plan, but then again, its the planning that will make the iteration a smooth one. One needs to keep an open mind and should be always receptive of the feedback received and if you are able to bring everything together than you are going to end up satisfied with the end results.
+Reflecting back on the tasks completed for this assignment, I would say that I learned a lot while practicing applying the design concepts we learned in classroom to a real world project. Website design is an iterative process no matter how much you plan. But then again, its the planning that will make the process a smooth one. One needs to keep an open mind and should be always receptive of the feedback received. And, if you are able to bring everything together, then you are going to end up satisfied with the end results.
 
 These are my key takeaways from this module and from DGL 309.

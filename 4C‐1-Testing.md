@@ -1,19 +1,19 @@
 # Testing Outback Nursery home page
 ## Quality Assurance Testing 
-### Navigation
+### 1. Navigation
 ![Homepage navigation test result](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/navigation-test.png)
 * The URLs listed were checked manually and no issues were found.
 
-### Functionality
+### 2. Functionality
 * The form submission was not working well during the test. I changed the link set in the action attribute to coming-soon.html to fix this issue.
 * For the modals functionality, no any pop-ups or dialog boxes are used on the homepage. However, the notice section added to display on the top of the homepage works well.
 * The hover states for all the elements are consistent.
 
-### Content
+### 3. Content
 * There are no spelling mistakes in the added content.
 * The images are accurately placed in relation to the page content.
 
-### Brand consistency
+### 4. Brand consistency
 I have tried making the site design as consistent as possible. Initially, the Contact section on the homepage had a dashed divider to create a sense of visual separation between the contact details and the contact form. However, this design element was not used with any of the other homepage sections which can give site user a feel of introducing a new design element on the website. To stick to the design consistency, I removed this design element from the Contact section.
 
 ## HTML and CSS code validation
@@ -44,6 +44,7 @@ I have tried making the site design as consistent as possible. Initially, the Co
 ![Accessibility Report before](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/accessibility-report-before.png)
 <br><br>
 **After:**
+<br><br>
 ![Accessibility Report after](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/accessibility-report-after.png)
 <br><br>
 There were mainly two accessibility concerns for the Outback Nursery homepage. 

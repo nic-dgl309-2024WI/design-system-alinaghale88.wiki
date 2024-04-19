@@ -14,7 +14,7 @@
 * The images are accurately placed in relation to the page content.
 
 ### Brand consistency
-* I have tried making the site design as consistent as possible. Initially, the Contact section on the homepage had a dashed divider to create a sense of visual separation between the contact details and the contact form. However, this design element was not used with any of the other homepage sections which can give site user a feel of introducing a new design element on the website. To stick to the design consistency, I removed this design element from the Contact section.
+I have tried making the site design as consistent as possible. Initially, the Contact section on the homepage had a dashed divider to create a sense of visual separation between the contact details and the contact form. However, this design element was not used with any of the other homepage sections which can give site user a feel of introducing a new design element on the website. To stick to the design consistency, I removed this design element from the Contact section.
 
 ## HTML and CSS code validation
 ### 1. HTML Validation Results
@@ -45,3 +45,11 @@
 <br><br>
 **After:**
 <br><br>
+There were mainly two accessibility concerns for the Outback Nursery homepage. 
+* The contact form added was missing labels.
+* The social icons and decorative icons used were not labeled for the screen reader users. 
+
+To fix this issue, I made the following changes:
+* Associated each input field with a label element.
+* Add aria-label attribute for the social links and decorative icons to provide meaningful labels for screen reader users.
+* Set aria-hidden="true" on the <i> element to indicate that the icon itself is decorative and should be ignored by assistive technologies.

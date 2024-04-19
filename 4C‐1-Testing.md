@@ -19,10 +19,13 @@
 ## HTML and CSS code validation
 ### 1. HTML Validation Results
 **Before:**
+<br>
 ![HTML Validation Result before correction](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/html-validation-result-before.png)
+<br>
 **After:**
+<br>
 ![HTML Validation Result After correction](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/html-validation-result-after.png)
-* There was a space character present in the mailto: URL scheme before the email address (name@email.com), which was causing the error. I removed the spacing to fix the issue.
+* There was a space character present in the mailto: URL scheme before the email address, which was causing the error. I removed the spacing to fix the issue.
 
 ### 2. CSS Validation Result
 ![CSS Validation Result](https://github.com/nic-dgl309-2024WI/design-system-alinaghale88/blob/main/images/css-validation-result.png)
